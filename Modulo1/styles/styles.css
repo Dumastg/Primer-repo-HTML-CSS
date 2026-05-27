@@ -1,0 +1,17 @@
+body {
+    background-color: rgb(216, 151, 151);
+
+}
+
+li{
+    background-color: rgb(109, 109, 212);
+}
+
+.sobre-mi{
+    background-color: red;
+}
+
+#texto{
+    font-size: 100px;
+
+}
